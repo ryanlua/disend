@@ -78,7 +78,7 @@ On the **Bot** page, under **Authorization Flow**, make sure "Public Bot" is not
 
 #### Installation Contexts
 
-On the **Installation** page, under **Installation Contexts** make sure "Guild Install" is selected.
+On the **Installation** page, under **Installation Contexts**, make sure "Guild Install" is selected.
 
 ![Installation contexts section on Installation page in App Settings](assets/installation-contexts.png)
 
@@ -108,7 +108,7 @@ On the **Bot** page, under **Authorization Flow**, make sure "Public Bot" is sel
 
 #### Installation Contexts
 
-On the **Installation** page, under **Installation Contexts** make sure "Guild Install" is selected.
+On the **Installation** page, under **Installation Contexts**, make sure "Guild Install" is selected.
 
 ![Installation contexts section on Installation page in App Settings](assets/installation-contexts.png)
 
