@@ -74,11 +74,11 @@ You will need to configure your Discord app to allow it to be installed on serve
 
 #### OAuth2 Authorizations
 
-On the **Bot** page, then under **Authorization Flow**, make sure "Public Bot" is not selected.
+On the **Bot** page, under **Authorization Flow**, make sure "Public Bot" is not selected.
 
 #### Installation Contexts
 
-On the **Installation** page, then under **Installation Contexts** make sure "Guild Install" is selected.
+On the **Installation** page, under **Installation Contexts** make sure "Guild Install" is selected.
 
 ![Installation contexts section on Installation page in App Settings](assets/installation-contexts.png)
 
@@ -88,7 +88,7 @@ On the **Installation** page, go to the **Install Link** section and select "Non
 
 #### Add App
 
-On the **OAuth2** page, then under **OAuth2 URL Generator**, add the `applications.commands` and `bot` scope and under **Bot Permissions**, add the `Send Messages` and `View Channels` permission.
+On the **OAuth2** page, under **OAuth2 URL Generator**, add the `applications.commands` and `bot` scope and under **Bot Permissions**, add the `Send Messages` and `View Channels` permission.
 
 Copy the **Generated URL** and paste it in your browser to add your bot to your server. It should look like this:
 
@@ -104,11 +104,11 @@ https://discord.com/oauth2/authorize?client_id=1239324702514745386&permissions=3
 
 #### OAuth2 Authorizations
 
-On the **Bot** page, then under **Authorization Flow**, make sure "Public Bot" is selected.
+On the **Bot** page, under **Authorization Flow**, make sure "Public Bot" is selected.
 
 #### Installation Contexts
 
-On the **Installation** page, then under **Installation Contexts** make sure "Guild Install" is selected.
+On the **Installation** page, under **Installation Contexts** make sure "Guild Install" is selected.
 
 ![Installation contexts section on Installation page in App Settings](assets/installation-contexts.png)
 
@@ -130,7 +130,7 @@ On the **Installation** page in the **Default Install Settings** section:
 
 #### Add App
 
-On the **Installation** page, go to the **Install Link** section and copy the Discord provided install link and paste it in your browser to add your bot to your server. It should look like this:
+On the **Installation** page, go to the **Install Link** section and copy the Discord-provided install link and paste it in your browser to add your bot to your server. It should look like this:
 
 ```
 https://discord.com/oauth2/authorize?client_id=1239324702514745386

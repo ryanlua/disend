@@ -106,7 +106,7 @@ Apps like [Discohook](https://discohook.app/) allow you to create the message pa
 
 ## Self-hosting
 
-Self hosting is free and allows you to customize what Disend looks like. If you want to self-host Disend, follow the instructions in the [contributing guidelines](CONTRIBUTING.md).
+Self-hosting is free and allows you to customize what Disend looks like. If you want to self-host Disend, follow the instructions in the [contributing guidelines](CONTRIBUTING.md).
 
 ## Support Server
 
