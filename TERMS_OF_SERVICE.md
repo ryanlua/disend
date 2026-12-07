@@ -1,101 +1,62 @@
 # Terms of Service
 
-#### Effective: March 6, 2026
+**Effective: December 7, 2026**
 
-#### Last Updated: March 6, 2026
+**Last Updated: December 7, 2026**
 
-## 1. Acceptance of Terms
+## Acceptance of Terms
 
-By using Disend ("the Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the Service.
+By using Disend ("the Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the Service.
 
-## 2. Description of Service
+## Description of Service
 
-Disend is a Discord application that lets authorized users submit JSON message payloads and send Discord messages with components (for example, rules, FAQs, and interactive layouts) in server channels.
+Disend is a Discord application that allows users to submit JSON message payloads and send Discord messages with components for sharing purposes. The Service delivers those messages through Discord interactions.
 
-The Service operates through Discord interactions and the Discord API. It may be used through the official hosted instance or a self-hosted deployment.
+## User Conduct
 
-## 3. Eligibility and Authorization
+You agree to use the Service responsibly and in compliance with:
 
-You represent that:
-
-- You are permitted to use Discord and to interact with the servers/channels where you use the Service.
-- You have appropriate authorization from server administrators to send content using the Service.
-- You will only submit payloads and content you have the right to use.
-
-## 4. Acceptable Use
-
-You agree to use the Service in compliance with:
-
-- Discord's Terms of Service, Developer Terms, and Community Guidelines
+- Discord's Terms of Service and Community Guidelines
 - All applicable laws and regulations
-- These Terms
+- These Terms of Service
+
+### Prohibited Uses
 
 You may not use the Service to:
 
-- Send unlawful, abusive, deceptive, or infringing content
-- Circumvent Discord permissions, moderation controls, or security mechanisms
-- Probe, disrupt, overload, reverse engineer, or otherwise interfere with the Service
-- Attempt unauthorized access to systems, tokens, credentials, or other users' data
+- Send messages or content without proper authorization in the servers or channels where you use the Service
+- Share or distribute content that violates Discord's Community Guidelines
+- Attempt to reverse engineer, modify, or interfere with the Service
+- Use the Service for illegal activities or to violate others' privacy
 
-## 5. Content and Responsibility
+## Privacy and Data
 
-You are solely responsible for:
+The Service processes Discord interaction and payload data to send messages. For detailed information about data handling, please refer to our [Privacy Policy](PRIVACY_POLICY.md).
 
-- The payloads and content you submit
-- The messages the Service sends on your behalf
-- Confirming payloads are valid and safe before submission
+## Intellectual Property
 
-The Service acts as a delivery tool and does not pre-screen all submitted content.
+The Service and its original content are owned by the Service provider and are protected by intellectual property laws. Users retain ownership of their original message content.
 
-## 6. Third-Party Platforms and Services
+## Disclaimer of Warranties
 
-The Service relies on third-party platforms and infrastructure, including:
+The Service is provided "as is" without warranties of any kind. We do not guarantee that the Service will be uninterrupted, error-free, or meet your specific requirements.
 
-- Discord (for interactions, APIs, and message delivery)
-- Cloudflare Workers (for hosting and runtime infrastructure)
+## Limitation of Liability
 
-Your use of those services is subject to their respective terms and policies.
+To the fullest extent permitted by law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of the Service.
 
-## 7. Privacy
+## Termination
 
-Use of the Service is also governed by our [Privacy Policy](PRIVACY_POLICY.md), which explains how information is processed.
+We reserve the right to terminate or suspend access to the Service at any time, for any reason, without prior notice.
 
-## 8. Intellectual Property
+## Changes to Terms
 
-The Service software, branding, and related materials are owned by their respective owners and protected by applicable intellectual property laws.
+We may update these Terms from time to time. Continued use of the Service after changes constitutes acceptance of the new Terms.
 
-You retain rights to the content you submit, and you grant us a limited license to process that content solely to operate the Service.
+## Contact Information
 
-## 9. Disclaimers
+If you have questions about these Terms, please contact us through our [GitHub repository](https://github.com/ryanlua/disend/issues) or disend@ryanluu.dev.
 
-The Service is provided "as is" and "as available," without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, and non-infringement.
+## Governing Law
 
-We do not warrant uninterrupted availability, error-free operation, or compatibility with every payload format.
-
-## 10. Limitation of Liability
-
-To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for any loss of data, profits, goodwill, or business interruption arising from or related to your use of the Service.
-
-## 11. Suspension and Termination
-
-We may suspend or terminate access to the Service at any time, with or without notice, including when we believe use violates these Terms, Discord rules, or applicable law.
-
-## 12. Changes to the Service or Terms
-
-We may modify, replace, or discontinue all or part of the Service at any time.
-
-We may update these Terms from time to time. Continued use after updates become effective constitutes acceptance of the revised Terms.
-
-## 13. Self-Hosted Deployments
-
-If you deploy your own copy of Disend, you are solely responsible for your instance, including its policies, legal compliance, moderation, security, and data handling practices.
-
-These Terms primarily govern use of the official Disend service and repository materials.
-
-## 14. Contact
-
-If you have questions about these Terms, please contact us through the [GitHub repository issues](https://github.com/ryanlua/disend/issues).
-
-## 15. Governing Law
-
-These Terms are governed by applicable law, without regard to conflict of law principles, unless otherwise required by mandatory local law.
+These Terms are governed by and construed in accordance with applicable laws, without regard to conflict of law principles.

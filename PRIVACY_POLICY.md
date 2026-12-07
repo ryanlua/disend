@@ -1,108 +1,98 @@
 # Privacy Policy
 
-#### Effective: March 6, 2026
+**Effective: December 7, 2026**
 
-#### Last Updated: March 6, 2026
+**Last Updated: December 7, 2026**
 
-## 1. Introduction
+## Introduction
 
-This Privacy Policy explains how Disend ("we," "our," or "the Service") processes information when you use our Discord application.
+This Privacy Policy explains how Disend ("we," "our," or "the Service") collects, uses, and protects information when you use our Discord application.
 
-## 2. Information We Process
+## Information We Collect
 
-When you use Disend, we may process the following categories of information:
+### Discord Interaction and Payload Data
 
-### 2.1 Discord Interaction Data
+When you use Disend to send message payloads, we temporarily process:
 
-- Discord interaction payloads required to handle slash commands and modal submissions
-- Discord identifiers and metadata included in those interactions (for example, interaction token, channel ID, guild context, and command data)
+- Discord interaction data required to handle slash commands and modal submissions
+- JSON message payload text you submit
+- Channel, server, and related Discord identifiers included in those interactions
+- Command and response metadata needed to complete the request
 
-### 2.2 User-Submitted Payload Content
+### Usage Information
 
-- JSON message payload text you enter in the `/send` modal
-- The resulting message payload sent to Discord APIs on your behalf
+We may collect:
 
-### 2.3 Operational and Error Data
+- Discord user IDs for command interactions
+- Server IDs where the bot is used
+- Basic usage analytics and error logs
 
-- Runtime logs and error data generated while operating the Service
-- Diagnostic details necessary to investigate failures, abuse, or reliability issues
+## How We Use Information
 
-## 3. How We Use Information
+We use the collected information to:
 
-We process information to:
+- Send message payloads to Discord on your behalf
+- Provide and improve the Service
+- Debug and fix technical issues
+- Analyze usage patterns to enhance user experience
 
-- Verify incoming Discord requests
-- Execute requested Service actions (for example, sending component-based messages)
-- Return command responses and follow-up status messages
-- Maintain security, prevent abuse, and troubleshoot incidents
-- Operate, maintain, and improve the Service
+## Data Processing and Storage
 
-## 4. Data Storage and Retention
+### Temporary Processing
 
-### 4.1 No Intentional Persistent Message Database
+Payload and interaction data is processed temporarily to send messages and is not permanently stored. The Service operates on a per-request basis without persistent message storage.
 
-Disend is designed to process requests in transit and does not intentionally maintain a long-term database of user-submitted payload content or sent message bodies as part of normal operation.
+### Sent Messages
 
-### 4.2 Temporary Processing and Logs
+Messages sent by the Service are delivered directly to Discord and are not stored on our servers.
 
-Data may exist transiently in memory during request handling. Operational logs or platform-generated logs may retain limited metadata or error details for security and debugging.
+### Cloudflare Workers
 
-### 4.3 Discord-Hosted Content
+The Service runs on Cloudflare Workers, which may temporarily cache data according to Cloudflare's privacy practices.
 
-Messages sent through Disend are delivered to Discord and then governed by Discord's infrastructure and retention controls.
+## Data Sharing
 
-## 5. Legal Bases and Compliance
+We do not sell, trade, or share your personal information with third parties, except:
 
-Where applicable, we process data to perform the Service you request, pursue legitimate interests in operating and securing the Service, and comply with legal obligations.
+- As required by law or legal process
+- To protect our rights and the safety of users
+- With service providers necessary for Service operation (e.g., Cloudflare)
 
-## 6. Data Sharing
+## Discord's Role
 
-We do not sell personal information. We may share information only:
+The Service operates within Discord's platform and is subject to Discord's Privacy Policy. Discord controls the delivery and storage of messages within their platform.
 
-- With infrastructure/service providers needed to run the Service
-- With Discord to fulfill requested bot actions
-- When required by law, legal process, or valid governmental request
-- To protect rights, safety, and service integrity
+## Data Security
 
-## 7. Third-Party Services
+We implement appropriate security measures to protect against unauthorized access, alteration, disclosure, or destruction of data. However, no method of transmission over the internet is 100% secure.
 
-The Service integrates with third-party platforms:
+## User Rights
 
-- **Discord:** [Discord Privacy Policy](https://discord.com/privacy)
-- **Cloudflare Workers:** [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/)
-
-Their practices may apply to data handled on their platforms.
-
-## 8. Security
-
-We use reasonable technical and organizational safeguards intended to protect data in transit and during processing. No method of transmission or storage is completely secure, and absolute security cannot be guaranteed.
-
-## 9. Your Choices and Rights
-
-Depending on your jurisdiction, you may have rights regarding personal information, such as access, correction, deletion, objection, or restriction.
-
-You may also:
+You have the right to:
 
 - Stop using the Service at any time
-- Remove the bot from servers you control
-- Contact us with privacy-related requests
+- Remove the bot from your servers
+- Contact us with privacy-related questions
 
-## 10. Children's Privacy
+## Children's Privacy
 
-The Service is not directed to children under 13 (or a higher age where required by local law). We do not knowingly collect personal information from children in violation of applicable law.
+The Service is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe we have collected such information, please contact us immediately.
 
-## 11. International Data Processing
+## International Users
 
-The Service may be accessed globally. By using the Service, you understand that information may be processed in countries other than your own, subject to applicable legal protections.
+The Service may be accessed from various countries. By using the Service, you consent to the processing of your information in accordance with this Privacy Policy.
 
-## 12. Self-Hosted Deployments
+## Changes to This Policy
 
-If you self-host Disend, the operator of that deployment is responsible for its privacy practices and legal compliance. This Privacy Policy primarily describes the official service and repository project.
+We may update this Privacy Policy from time to time. We will notify users of significant changes through appropriate channels. Continued use of the Service constitutes acceptance of any changes.
 
-## 13. Changes to This Policy
+## Contact Information
 
-We may update this Privacy Policy periodically. Updates are effective when posted with a revised "Last Updated" date. Continued use of the Service after changes means you accept the updated policy.
+If you have questions about this Privacy Policy, please contact us through our [GitHub repository](https://github.com/ryanlua/disend/issues) or disend@ryanluu.dev.
 
-## 14. Contact
+## Third-Party Services
 
-For privacy questions or requests, contact us via [GitHub issues](https://github.com/ryanlua/disend/issues).
+The Service integrates with:
+
+- **Discord:** Subject to [Discord's Privacy Policy](https://discord.com/privacy)
+- **Cloudflare Workers:** Subject to [Cloudflare's Privacy Policy](https://www.cloudflare.com/privacypolicy/)
