@@ -8,7 +8,7 @@ import {
 } from 'discord-api-types/v10';
 
 /**
- * Clip command to create a clip from a message.
+ * Send command to send a message payload from JSON.
  * @type {import('discord-api-types/v10').RESTPostAPIApplicationCommandsJSONBody}
  */
 export const SEND_COMMAND = {
