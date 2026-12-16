@@ -1,5 +1,5 @@
 /**
- * Sends a message payloads that are specified by the user in a modal.
+ * Sends a message payload that are specified by the user in a modal.
  * This file was made using AI and hasn't been fully tested.
  * @todo: Clean up and improve error handling.
  */
